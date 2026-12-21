@@ -7,3 +7,4 @@
 | 猫生一日 | [在 B 站试玩](https://www.bilibili.com/toy/kitty-home/index.html) |
 | 荒野猎踪：一人一犬一杆枪 | [在 B 站试玩](https://www.bilibili.com/toy/mist-creek/index.html) |
 | 茶香入梦 | [在 B 站试玩](https://www.bilibili.com/toy/goodnight-tea/index.html) |
+| 雪线狂飙 | [在 B 站试玩](https://www.bilibili.com/toy/snowline-rush/index.html) |
